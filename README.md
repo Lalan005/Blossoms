@@ -2,6 +2,8 @@
 
 A mobile-first creative practice studio built with React, TypeScript, Vite, and Tailwind CSS. Spin the constraint wheel to generate drawing prompts, inspect curated color palettes, paint against a live focus timer with themed reference boards, upload completed studies, and track your creative streak and progress.
 
+https://blossoms.ai.studio
+
 ## Features
 
 - **Artist Accounts & Profile**: Sign up, sign in, or continue as a guest artist. User accounts, daily practice goals, streaks, and galleries are persisted per user in `localStorage`.
