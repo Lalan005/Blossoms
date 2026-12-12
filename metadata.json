@@ -1,0 +1,6 @@
+{
+  "name": "Blossoms",
+  "description": "A tactile dark-studio art challenge generator with a spinning constraint wheel, palette inspector, focus timer, and visual progress gallery.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
